@@ -1,0 +1,6 @@
+output/
+__pycache__/
+*.blend
+*.blend1
+.DS_Store
+.env
